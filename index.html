@@ -16,7 +16,7 @@
       <br />
       <main>
         <h3>What would you like to write about?</h3>
-        <form>
+        <form id="poem-generator-form">
           <input
             type="text"
             placeholder="Write thoughts, feelings, memories or idea to begin.."
@@ -30,12 +30,7 @@
           />
         </form>
         <h3>Your Creation</h3>
-        <div class="poem">
-          You may write me down in history<br />
-          With your bitter, twisted lies,<br />
-          You may tread me in the very dirt<br />
-          But still, like dust, I’ll rise.
-        </div>
+        <div class="poem" id="poem"></div>
       </main>
       <footer>
         This AI Project was coded by
@@ -49,6 +44,7 @@
         >.
       </footer>
     </div>
+    <script src="https://unpkg.com/typewriter-effect@3/dist/core.js"></script>
     <script src="src/index.js"></script>
   </body>
 </html>
