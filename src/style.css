@@ -63,6 +63,16 @@ form {
   width: 150px;
 }
 
+.submit-button:hover {
+  background-color: #370700;
+  color: #fcfdd5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hidden {
+  display: none;
+}
 .poem {
   font-size: 16px;
   background-color: #fcfdd5;
@@ -77,4 +87,37 @@ footer {
   text-align: center;
   font-size: 13px;
   margin-top: 30px;
+}
+
+.loading {
+  display: none;
+  font-size: 25px;
+  text-align: center;
+  opacity: 1;
+  animation: blink 1.5s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.3;
+  }
+}
+
+.loading.fade-out {
+  animation: fadeOut 1.5s ease forwards;
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
 }
